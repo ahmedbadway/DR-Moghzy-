@@ -50,7 +50,9 @@ section[id] {
   }
 }
 
-.page h1,
+/* Not the hero title: it has its own entrance (.hero-anim). This rule would
+   replace that one, and the title would be invisible again when it ends. */
+.page h1:not(.hero-anim),
 .page h2 {
   animation: headingSlide 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   animation-delay: 0.15s;
@@ -94,7 +96,7 @@ section[id] {
   html { scroll-behavior: auto; }
   .page-transition,
   .page > section,
-  .page h1,
+  .page h1:not(.hero-anim),
   .page h2 {
     animation: none;
   }

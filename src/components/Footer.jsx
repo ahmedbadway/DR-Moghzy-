@@ -111,7 +111,7 @@ export default function Footer() {
                 <div className="contact-icon">📞</div>
                 <div className="contact-text">
                   <span>Phone</span>
-                  <a href="tel:+201000000000">+20 100 000 0000</a>
+                  <a href="tel:+201119291117">+20 111 929 1117</a>
                 </div>
               </div>
               <div className="footer-contact-item">

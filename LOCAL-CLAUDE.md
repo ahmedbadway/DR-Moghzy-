@@ -71,4 +71,8 @@
 ---
 
 ## 💬 Notes
-(anything else about the client or the project)
+- Hero title: its entrance is `.hero-anim` (`hero.css`). Keep it out of the `.page h1` rule in `transitions.css`: that rule would replace it, and the title would disappear about a second after the page opens
+- Hero height: a minimum of one screen and never a fixed height, because on a phone the words and the cards are taller than the screen. The video is sized from the hero (140%), so its framing stays the same
+- Reduced motion: no entrances, the title is there from the start
+- The white title over the video, measured every 3 seconds of it at 5 screen sizes: 5.6:1 at worst
+- The clinic's phone and WhatsApp number is in two files: `CTA.jsx` (booking section) and `Footer.jsx`

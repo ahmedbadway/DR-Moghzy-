@@ -4,8 +4,10 @@
 .hero {
   position: relative;
   width: 100vw;
+  /* At least one screen, never exactly one: on a phone the words and the cards
+     are taller than that, and a fixed height cut the title off the top. */
   min-height: 100vh;
-  height: 100vh;
+  padding: 0;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -16,10 +18,10 @@
 /* Parallax video background — translated via JS at 70% scroll speed */
 .hero-bg {
   position: absolute;
-  top: -20vh;
+  top: -20%;
   left: 0;
   width: 100vw;
-  height: 140vh;
+  height: 140%;
   z-index: 0;
   overflow: hidden;
   will-change: transform;
