@@ -25,11 +25,6 @@ export default function Footer() {
     if (el) el.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const handleNewsletter = (e) => {
-    e.preventDefault();
-    alert('Thank you for subscribing! We will keep you updated.');
-  };
-
   return (
     <footer className="footer">
       <div className="container">
@@ -96,8 +91,8 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact + Newsletter */}
-          <div className="footer-col footer-newsletter">
+          {/* Contact */}
+          <div className="footer-col footer-contact">
             <h4>Contact</h4>
             <div className="footer-contact-list">
               <div className="footer-contact-item">
@@ -114,26 +109,6 @@ export default function Footer() {
                   <a href="tel:+201119291117">+20 111 929 1117</a>
                 </div>
               </div>
-              <div className="footer-contact-item">
-                <div className="contact-icon">✉️</div>
-                <div className="contact-text">
-                  <span>Email</span>
-                  <a href="mailto:info@drmoghazy.com">info@drmoghazy.com</a>
-                </div>
-              </div>
-            </div>
-
-            <div style={{ marginTop: 24 }}>
-              <p className="newsletter-text">Stay updated with the latest treatments and offers.</p>
-              <form className="newsletter-form" onSubmit={handleNewsletter}>
-                <input
-                  type="email"
-                  className="newsletter-input"
-                  placeholder="Your email"
-                  required
-                />
-                <button type="submit" className="newsletter-btn">Subscribe</button>
-              </form>
             </div>
           </div>
         </div>
@@ -142,11 +117,6 @@ export default function Footer() {
           <p className="footer-copy">
             © {new Date().getFullYear()} DR. Moghazy — Hair &amp; Cosmetic Surgery. All rights reserved.
           </p>
-          <div className="footer-bottom-links">
-            <a href="#hero" onClick={e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Privacy Policy</a>
-            <a href="#hero" onClick={e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Terms of Service</a>
-            <a href="#hero" onClick={e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Cookie Policy</a>
-          </div>
         </div>
       </div>
     </footer>
